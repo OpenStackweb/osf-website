@@ -33,7 +33,7 @@ projectList:
     links:
       - link: http://lists.katacontainers.io/cgi-bin/mailman/listinfo
         text: Mailing Lists
-      - link: https://katacontainers.io/docs/
+      - link: https://kata-containers.github.io/kata-containers/
         text: Documentation
       - link: https://github.com/kata-containers/kata-containers/releases
         text: Releases

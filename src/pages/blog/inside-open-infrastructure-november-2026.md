@@ -39,7 +39,7 @@ The strength of OpenInfra has always come from the people behind the technology.
 
 * The new Kata Containers [4.4.0](https://github.com/kata-containers/kata-containers/releases/tag/4.4.0) release is now available! Check out the [release notes](https://github.com/kata-containers/kata-containers/blob/main/docs/releases/4.4.0.md) to learn more.
 
-[OpenDev](https://opendev.org/) 
+### [OpenDev](https://opendev.org/) 
 
 * The OpenDev team is preparing to upgrade Gerrit on [review.opendev.org](http://review.opendev.org) to Gerrit 3.14 in early December. Please subscribe to the [service-announce@lists.opendev.org](https://lists.opendev.org/mailman3/lists/service-announce.lists.opendev.org/) mailing list for notifications on when this upgrade will occur as well as other important announcements.
 
@@ -47,7 +47,7 @@ The strength of OpenInfra has always come from the people behind the technology.
 
 * Check out the new [StarlingX 13.0 release](https://www.starlingx.io/blog/starlingx-release-13/), which brings you big upgrades in the platform components, such as Debian 13 “Trixie”, Kubernetes v1.35 and OpenStack 2026.1 “Gazpacho”. Along with an updated foundation, you will also get enhanced certificate management, new PTP features and much more!
 
-#### [Zuul](zuul-ci.org)
+### [Zuul](zuul-ci.org)
 
 * Support for Ansible 13 has been added to the development version of Zuul. OpenDev is beta testing this new version of Ansible, and tools like the zuul-jobs role library are being updated to support Ansible 13 too. Zuul operators may want to start planning now for the addition of Ansible 13 and removal of Ansible 9 from Zuul.
 

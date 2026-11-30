@@ -60,7 +60,7 @@ const GenericPage = ({ isLoggedUser, data }) => {
   const { markdownRemark: post } = data
 
   return (
-    <Layout>
+    <Layout lang={post.frontmatter.pageLanguage}>
       <SEO seo={post.frontmatter.seo ? post.frontmatter.seo : null} />
       <GenericPageTemplate
         isLoggedUser={isLoggedUser}
@@ -87,6 +87,7 @@ export const genericPageQuery = graphql`
     markdownRemark(id: { eq: $id }) {
       html
       frontmatter {
+        pageLanguage
         seo {
           title
           description

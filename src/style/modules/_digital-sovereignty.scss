@@ -26,6 +26,22 @@
       margin: 0 auto;
     }
   }
+  .ds-guide-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 1em;
+  }
+
+  .ds-translation-credits {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding-inline-start: 1.5em;
+    list-style: disc;
+  }
+
   .ds-section {
     padding: 70px 0;
     @media (max-width: 767px) {
@@ -127,6 +143,8 @@
       font-size: 18px;
       line-height: 28px;
       margin: 0;
+      &:lang(ja)::before { content: '「'; }
+      &:lang(ja)::after { content: '」'; }
       &::before {
         content: '"';
         color: #fec84b;

@@ -15,6 +15,8 @@ title: "OpenStack vs Proprietary Clouds: A Digital Sovereignty Comparison Guide"
 subTitle: "Authors: Daniel Bodky, Rodolfo Casas, Simon Dodsley, Jenny Fowler,
   Kurt Garloff, Sash Ghosh, Kendall Nelson"
 ---
+<a lang="ja" hreflang="ja" href="/openstack-vs-proprietary-clouds-a-digital-sovereignty-comparison-guide-jp/">日本語版</a>
+
 # Introduction
 
 Digital sovereignty is increasingly about ensuring that critical digital infrastructure remains available, supportable, and adaptable regardless of geopolitical events, commercial disputes, or changes in vendor relationships. While data governance and regulatory compliance remain important, governments and critical infrastructure operators are placing greater emphasis on business continuity, operational resilience, and reducing strategic dependencies that could jeopardize essential services.

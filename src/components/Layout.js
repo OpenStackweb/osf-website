@@ -14,7 +14,7 @@ import {getEnvVariable, SPONSORED_PROJECT_ID} from '../utils/envVariables'
 // smooth scroll polyfill needed for Safari
 smoothscroll.polyfill()
 
-const TemplateWrapper = ({ children, style, lastBuild, syncData }) => {
+const TemplateWrapper = ({ children, style, lang, lastBuild, syncData }) => {
 
     useEffect(() => {
         if (!lastBuild || settings.lastBuild > lastBuild) {
@@ -27,7 +27,7 @@ const TemplateWrapper = ({ children, style, lastBuild, syncData }) => {
     return (
         <div className="wrapper" style={style}>
             <Helmet>
-                <html lang="en" />
+                <html lang={lang || "en"} />
                 <link rel="apple-touch-icon" sizes="180x180" href={`${withPrefix('/')}img/apple-touch-icon.png`} />
                 <link rel="icon" type="image/png" href={`${withPrefix('/')}img/favicon-32x32.png`} sizes="32x32" />
                 <link rel="icon" type="image/png" href={`${withPrefix('/')}img/favicon-16x16.png`} sizes="16x16" />

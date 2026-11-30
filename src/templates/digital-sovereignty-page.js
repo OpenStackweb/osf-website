@@ -31,6 +31,8 @@ export const DigitalSovereigntyPageTemplate = ({
   quotes,
   relatedResources,
   joinHtml,
+  labels,
+  translationCredits,
   members,
 }) => {
   return (
@@ -61,7 +63,7 @@ export const DigitalSovereigntyPageTemplate = ({
           {quotes && quotes.length > 0 && (
             <section className="ds-section ds-section-quotes">
               <div className="container">
-                <h2 className="ds-section-title ds-section-title-light">OpenInfra in Practice</h2>
+                <h2 className="ds-section-title ds-section-title-light">{labels.practice}</h2>
                 <div className="ds-quotes-container">
                   {quotes.map((q, i) => (
                     <div key={i} className="ds-quote-card">
@@ -77,12 +79,12 @@ export const DigitalSovereigntyPageTemplate = ({
           {relatedResources && relatedResources.length > 0 && (
             <section className="ds-section ds-section-resources">
               <div className="container">
-                <h2 className="ds-section-title">Related Resources</h2>
+                <h2 className="ds-section-title">{labels.resources}</h2>
                 <div className="ds-resources-grid">
                   {relatedResources.map((r, i) => {
                     const iconKey = r.icon || (i === 2 ? 'video' : 'article')
                     const iconPath = iconKey === 'video' ? '/img/video.svg' : '/img/article.svg'
-                    const iconAlt = iconKey === 'video' ? 'Video resource' : 'Article resource'
+                    const iconAlt = iconKey === 'video' ? labels.video : labels.article
                     return (
                     <LinkComponent
                       key={i}
@@ -109,18 +111,10 @@ export const DigitalSovereigntyPageTemplate = ({
           <section className="ds-section ds-section-join">
             <div className="container">
               <h2 className="ds-section-title ds-section-title-light">
-                <span className="ds-section-title-sub">Join the OpenInfra</span>
-                Digital Sovereignty Working Group
+                <span className="ds-section-title-sub">{labels.joinLead}</span>
+                {labels.joinTitle}
               </h2>
-              <div className="ds-join-body">
-                <p>
-                  The OpenInfra Digital Sovereignty Working Group meets regularly to collaborate on guiding resources in the space and how to leverage OpenInfra technologies, surface new regulations that are being leveled globally shaping the future of digital sovereignty, discuss case studies and share perspectives from different regions around the world.
-                </p>
-                <p>
-                  If your organization is building a digital sovereignty strategy with OpenInfra technologies (or wants to!), get involved in the OpenInfra Digital Sovereignty Working Group by{' '}
-                  <a href="https://openinfrafoundation.formstack.com/forms/digital_sovereignty_wg_interest_form" target="_blank" rel="noopener noreferrer">filling out this interest form</a>.
-                </p>
-              </div>
+              <div className="ds-join-body" dangerouslySetInnerHTML={{ __html: joinHtml }} />
               <div className="ds-join-cta">
                 <LinkComponent
                   href="https://openinfrafoundation.formstack.com/forms/digital_sovereignty_wg_interest_form"
@@ -128,7 +122,7 @@ export const DigitalSovereigntyPageTemplate = ({
                   rel="noopener noreferrer"
                   className="ds-join-button"
                 >
-                  Get Involved
+                  {labels.joinButton}
                 </LinkComponent>
               </div>
             </div>
@@ -139,8 +133,8 @@ export const DigitalSovereigntyPageTemplate = ({
             <section className="ds-section ds-section-members">
               <div className="container">
                 <h2 className="ds-section-title">
-                  OpenInfra Members
-                  <span className="ds-section-title-sub">in the Digital Sovereignty Working Group</span>
+                  {labels.membersTitle}
+                  <span className="ds-section-title-sub">{labels.membersSubtitle}</span>
                 </h2>
                 <div className="ds-members-grid">
                   {members.map((m, i) => {
@@ -173,6 +167,17 @@ export const DigitalSovereigntyPageTemplate = ({
             </section>
           )}
 
+          {translationCredits && (
+            <section className="ds-section">
+              <div className="container">
+                <h2 className="ds-section-title">{translationCredits.title}</h2>
+                <ul className="ds-translation-credits">
+                  {translationCredits.names.map(name => <li key={name}>{name}</li>)}
+                </ul>
+              </div>
+            </section>
+          )}
+
           {footer?.display && (
             <Hero content={footer} />
           )}
@@ -190,6 +195,8 @@ DigitalSovereigntyPageTemplate.propTypes = {
   quotes: PropTypes.array,
   relatedResources: PropTypes.array,
   joinHtml: PropTypes.string,
+  labels: PropTypes.object.isRequired,
+  translationCredits: PropTypes.object,
   members: PropTypes.array,
 }
 
@@ -197,21 +204,15 @@ const DigitalSovereigntyPage = ({ isLoggedUser, data }) => {
   const { markdownRemark: post } = data
   const { frontmatter } = post
 
-  // Extract stance body: content after first </h2> until next <h2> or end of string
-  const html = post.html || ''
-  const firstSectionMatch = html.match(/<h2[^>]*>[\s\S]*?<\/h2>([\s\S]*?)(?=<h2|$)/i)
-  const stanceHtml = firstSectionMatch ? firstSectionMatch[1].trim() : ''
-
-  // Extract join section body: content after "Join the OpenInfra..." h2 until next <h2>
-  const joinSectionMatch = html.match(/<h2[^>]*>Join the OpenInfra[\s\S]*?<\/h2>([\s\S]*?)(?=<h2|$)/i)
-  const joinHtml = joinSectionMatch ? joinSectionMatch[1].trim() : ''
+  // A thematic break in each landing page separates its introduction from the working group copy.
+  const [stanceHtml, joinHtml] = (post.html || '').split(/<hr\s*\/?>/i)
 
   const quotes = frontmatter.quotes || []
   const relatedResources = frontmatter.relatedResources || []
-  const members = frontmatter.members || []
+  const members = data.roster.frontmatter.members || []
 
   return (
-    <Layout>
+    <Layout lang={frontmatter.pageLanguage}>
       <SEO seo={frontmatter.seo ? frontmatter.seo : null} />
       <DigitalSovereigntyPageTemplate
         isLoggedUser={isLoggedUser}
@@ -222,6 +223,8 @@ const DigitalSovereigntyPage = ({ isLoggedUser, data }) => {
         quotes={quotes}
         relatedResources={relatedResources}
         joinHtml={joinHtml}
+        labels={frontmatter.sovereigntyLabels}
+        translationCredits={frontmatter.translationCredits}
         members={members}
       />
     </Layout>
@@ -272,6 +275,26 @@ export const digitalSovereigntyPageQuery = graphql`
           url
           icon
         }
+        pageLanguage
+        translationCredits {
+          title
+          names
+        }
+        sovereigntyLabels {
+          practice
+          resources
+          video
+          article
+          joinLead
+          joinTitle
+          joinButton
+          membersTitle
+          membersSubtitle
+        }
+      }
+    }
+    roster: markdownRemark(fields: { slug: { eq: "/digital-sovereignty/" } }) {
+      frontmatter {
         members {
           name
           logoUrl

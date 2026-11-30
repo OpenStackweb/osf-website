@@ -15,6 +15,16 @@ footer:
   subTitle: Learn how you can get involved in initiatives around open infrastructure.
   buttonText: JOIN
   button: https://openinfra.dev/join/
+sovereigntyLabels:
+  practice: OpenInfra in Practice
+  resources: Related Resources
+  video: Video resource
+  article: Article resource
+  joinLead: Join the OpenInfra
+  joinTitle: Digital Sovereignty Working Group
+  joinButton: Get Involved
+  membersTitle: OpenInfra Members
+  membersSubtitle: in the Digital Sovereignty Working Group
 quotes:
   - text: NUBO, a French interministerial cloud project, built and operated by the Ministry of Economics and Finance, has emerged as a leading example of how open-source technologies — especially OpenStack — can power sovereign, secure, and scalable digital infrastructure.
   - text: STACKIT, the cloud and colocation provider of Schwarz Group, has fully embraced the concept of digital sovereignty by leveraging OpenStack, an open-source cloud platform that ensures full control over data storage and processing while adhering to stringent legal requirements.
@@ -85,8 +95,6 @@ members:
     logoUrl: /img/digital-sovereignty/vyos-sm1.png
 ---
 
-## Stance on Digital Sovereignty
-
 <p>Digital sovereignty is the ability for everyone to be able to perform their roles in the digital world independently, self-determinedly and securely. In infrastructure, that starts with owning your data and controlling where it lives and runs and extends to who is able to access it. But real control requires more: the ability to understand, modify, and innovate on the software itself. Technologies following the “4 Opens” development methodology, transparent providers, interoperability, and the option to self-host give users that power.</p>
 
 <p>Open source projects including OpenStack, Kata Containers, StarlingX, and Zuul, supported by the OpenInfra Foundation, provide the building blocks. Rooted in global communities and neutral governance, open infrastructure brings digital sovereignty within reach.</p>
@@ -97,3 +105,11 @@ members:
   <a href="https://openinfra.org/best-practices-with-openinfra-for-digital-sovereignty" class="button button-red">Get the Best Practices Guide</a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://openinfra.org/openstack-vs-proprietary-clouds-a-digital-sovereignty-comparison-guide" class="button button-red">See the Comparison Guide</a>
 </div>
+
+<p style="text-align: center;"><a lang="ja" hreflang="ja" href="/digital-sovereignty-jp/">日本語版</a></p>
+
+---
+
+The OpenInfra Digital Sovereignty Working Group meets regularly to collaborate on guiding resources in the space and how to leverage OpenInfra technologies, surface new regulations that are being leveled globally shaping the future of digital sovereignty, discuss case studies and share perspectives from different regions around the world.
+
+If your organization is building a digital sovereignty strategy with OpenInfra technologies (or wants to!), get involved in the OpenInfra Digital Sovereignty Working Group by <a href="https://openinfrafoundation.formstack.com/forms/digital_sovereignty_wg_interest_form" target="_blank" rel="noopener noreferrer">filling out this interest form</a>.

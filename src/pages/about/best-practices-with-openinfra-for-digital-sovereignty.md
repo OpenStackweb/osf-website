@@ -12,6 +12,8 @@ title: Best Practices with OpenInfra for Digital Sovereignty
 subTitle: "Authors: Simon Dodsley, Jenny Fowler, Kurt Garloff, Soumaya Msallem,
   Kendall Nelson, Anoop Shukla, Sang Tran Quoc"
 ---
+<a lang="ja" hreflang="ja" href="/best-practices-with-openinfra-for-digital-sovereignty-jp/">日本語版</a>
+
 # Introduction
 
 Cloud infrastructure decisions that once looked straightforward have become politically and strategically complex. Organizations that spent the last decade chasing scalability and cloud convenience are now grappling with the consequences: tighter privacy regulations, unpredictable trade dynamics, and growing pressure to demonstrate control over the data they hold. Digital sovereignty sits at the center of it all. 

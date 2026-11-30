@@ -54,6 +54,14 @@ export const DigitalSovereigntyPageTemplate = ({
                     className="ds-stance-body"
                     dangerouslySetInnerHTML={{ __html: stanceHtml }}
                   />
+                  {translationCredits && (
+                    <aside className="ds-translation-credits" aria-labelledby="ds-translation-heading">
+                      <h2 id="ds-translation-heading">{translationCredits.title}</h2>
+                      <ul>
+                        {translationCredits.names.map(name => <li key={name}>{name}</li>)}
+                      </ul>
+                    </aside>
+                  )}
                 </div>
               </div>
             </div>
@@ -163,17 +171,6 @@ export const DigitalSovereigntyPageTemplate = ({
                     )
                   })}
                 </div>
-              </div>
-            </section>
-          )}
-
-          {translationCredits && (
-            <section className="ds-section">
-              <div className="container">
-                <h2 className="ds-section-title">{translationCredits.title}</h2>
-                <ul className="ds-translation-credits">
-                  {translationCredits.names.map(name => <li key={name}>{name}</li>)}
-                </ul>
               </div>
             </section>
           )}

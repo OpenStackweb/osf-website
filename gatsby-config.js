@@ -304,7 +304,10 @@ module.exports = {
         // js/jsx/ts/tsx), so tags that appear solely in markdown -- such as the
         // numbered lists in legal pages -- must be kept explicitly.
         purgeCSSOptions: {
-          safelist: { greedy: [/(^|\s)ol($|[\s:.[])/] },
+          safelist: {
+            standard: ["ds-guide-links"],
+            greedy: [/(^|\s)ol($|[\s:.[])/],
+          },
         },
         purgeOnly: ["/style"], // applies purging only on the bulma css file
       },

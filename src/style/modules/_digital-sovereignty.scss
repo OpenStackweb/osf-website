@@ -37,9 +37,16 @@
   .ds-translation-credits {
     width: fit-content;
     max-width: 100%;
-    margin: 0 auto;
-    padding-inline-start: 1.5em;
-    list-style: disc;
+    margin: 32px auto 0;
+    h2 {
+      font-size: 20px;
+      margin: 0 0 8px;
+    }
+    ul {
+      margin: 0;
+      padding-inline-start: 1.5em;
+      list-style: disc;
+    }
   }
 
   .ds-section {

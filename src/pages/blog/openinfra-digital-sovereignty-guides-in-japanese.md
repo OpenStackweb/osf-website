@@ -20,15 +20,11 @@ seo:
 
 <section id="english" lang="en" aria-label="English">
 
-The OpenInfra Foundation partnered with the Linux Foundation and the Cloud Native Computing Foundation (CNCF) to bring our digital sovereignty resources to Japanese readers. The [Japanese edition](https://openinfra.org/digital-sovereignty-jp/) includes an overview, two technical guides, and Japanese versions of all three reference architecture diagrams.
+If a cloud provider ends support for a platform, the hospitals and public agencies that depend on it still have services to run. Infrastructure teams around the world face the same question. Do they have the access, skills, and authority to keep those services running with a different provider? That’s one practical test of digital sovereignty.
 
-We’re grateful to the three members of Japan’s open source community who translated and reviewed the material:
+Open source gives operators the freedom to inspect the code, maintain it themselves, or choose someone else to support it. Regional partners help make those options usable. An engineer in Japan can test a recovery procedure with a local operator, document it in Japanese, and contribute a fix upstream that other operators can use.
 
-- **武藤 周**　日本電気株式会社 (NEC Corporation), CNCF Ambassador and TODO OSPO Ambassador
-
-- **稲生 章人**　日本電気株式会社 (NEC Corporation)
-
-- **松下 意悟**　NTTドコモビジネス株式会社 (NTT DOCOMO BUSINESS)
+OpenInfra’s [Japanese digital sovereignty resources](https://openinfra.org/digital-sovereignty-jp/) include an overview, two technical guides, and Japanese versions of all three reference architecture diagrams.
 
 ### Why these guides matter in Japan now
 
@@ -42,7 +38,17 @@ If you’re designing a cloud, start with [Best Practices with OpenInfra for Dig
 
 If you’re evaluating providers, the [OpenStack and Proprietary Clouds Comparison Guide](https://openinfra.org/openstack-vs-proprietary-clouds-a-digital-sovereignty-comparison-guide-jp/) puts the options side by side. Bring it to your next vendor conversation and pick a question to test. Can your team restore a workload on another platform? What access, support, and data transfer costs would that involve?
 
-We’d like to hear from operators in Japan who have run that kind of test. What moved easily, and where did you still need the original provider’s help? To share your experience or get involved with the [OpenInfra Digital Sovereignty Working Group](https://openinfrafoundation.formstack.com/forms/digital_sovereignty_wg_interest_form), email us at [ecosystem@openinfra.org](mailto:ecosystem@openinfra.org).
+### The Japanese translation team
+
+The OpenInfra Foundation partnered with the Linux Foundation and the Cloud Native Computing Foundation (CNCF) to produce the Japanese edition. We’re grateful to the three members of Japan’s open source community who translated and reviewed the material.
+
+- **武藤 周**　日本電気株式会社 (NEC Corporation), CNCF Ambassador and TODO OSPO Ambassador
+
+- **稲生 章人**　日本電気株式会社 (NEC Corporation)
+
+- **松下 意悟**　NTTドコモビジネス株式会社 (NTT DOCOMO BUSINESS)
+
+We’d like to hear from operators in Japan who have tested moving a workload between providers. What moved easily, and where did you still need the original provider’s help? To share your experience or get involved with the [OpenInfra Digital Sovereignty Working Group](https://openinfrafoundation.formstack.com/forms/digital_sovereignty_wg_interest_form), email us at [ecosystem@openinfra.org](mailto:ecosystem@openinfra.org).
 
 </section>
 
@@ -50,13 +56,11 @@ We’d like to hear from operators in Japan who have run that kind of test. What
 
 <h2 id="japanese-title">OpenInfra デジタル主権ガイドの日本語版を公開しました</h2>
 
-OpenInfra Foundation は、Linux Foundation および Cloud Native Computing Foundation（CNCF）と協力し、デジタル主権に関する資料を日本語で公開しました。[日本語版](https://openinfra.org/digital-sovereignty-jp/)では、デジタル主権の概要と 2 本の技術ガイドをお読みいただけます。リファレンスアーキテクチャを示す 3 点の図も日本語になりました。
+クラウドプロバイダーがプラットフォームのサポートを終了しても、それを利用する病院や行政機関はサービスを止めるわけにはいきません。世界各地のインフラ運用チームに共通するのは、別のプロバイダーに切り替えてもサービスを継続できるかという問いです。必要なシステムやデータにアクセスできるか。運用を引き継ぐ技術と権限があるか。これは、デジタル主権を実務の面から確かめる一つの方法です。
 
-翻訳とレビューを担当してくださった、日本のオープンソースコミュニティの皆さまに感謝します。
+オープンソースであれば、運用者はコードを調べ、自分たちで保守することも、別の事業者にサポートを依頼することもできます。そうした選択肢を現場で生かすうえで、地域のパートナーが力を発揮します。たとえば、日本のエンジニアが地域の運用者と一緒に復旧手順を検証し、日本語で文書化する。その過程で見つけた不具合の修正を開発元のプロジェクトに還元すれば、他の地域の運用者もその成果を利用できます。
 
-- **武藤 周**　日本電気株式会社、CNCF Ambassador、TODO OSPO Ambassador
-- **稲生 章人**　日本電気株式会社
-- **松下 意悟**　NTTドコモビジネス株式会社
+OpenInfra の[デジタル主権に関する日本語版資料](https://openinfra.org/digital-sovereignty-jp/)には、デジタル主権の概要、2 本の技術ガイド、日本語で読める 3 点のリファレンスアーキテクチャ図を掲載しています。
 
 ### 今、日本でこのガイドが役立つ理由
 
@@ -70,6 +74,14 @@ OpenInfra Foundation は、Linux Foundation および Cloud Native Computing Fou
 
 プロバイダーを選定する方は、[「OpenStack とプロプライエタリなクラウド：デジタル主権の比較ガイド」](https://openinfra.org/openstack-vs-proprietary-clouds-a-digital-sovereignty-comparison-guide-jp/)で選択肢を比較できます。次の打ち合わせで、実際に検証したい項目を一つ選んでみてください。たとえば、自分たちのチームでワークロードを別のプラットフォームに復元できるでしょうか。そのためにどのようなアクセス権やサポートが必要で、データ転送にはいくらかかるでしょうか。
 
-こうした検証を経験された日本の運用者の皆さま、どの部分はスムーズに移行でき、どこで元のプロバイダーの協力が必要でしたか。ご経験を共有いただける方や、[OpenInfra Digital Sovereignty Working Group](https://openinfrafoundation.formstack.com/forms/digital_sovereignty_wg_interest_form)の活動に関心のある方は、[ecosystem@openinfra.org](mailto:ecosystem@openinfra.org) までご連絡ください。
+### 日本語版の翻訳チーム
+
+OpenInfra Foundation は、Linux Foundation および Cloud Native Computing Foundation（CNCF）と協力して日本語版を制作しました。翻訳とレビューを担当してくださった、日本のオープンソースコミュニティの皆さまに感謝します。
+
+- **武藤 周**　日本電気株式会社、CNCF Ambassador、TODO OSPO Ambassador
+- **稲生 章人**　日本電気株式会社
+- **松下 意悟**　NTTドコモビジネス株式会社
+
+日本でプロバイダー間のワークロード移行を検証された運用者の皆さま、どの部分はスムーズに移行でき、どこで元のプロバイダーの協力が必要でしたか。ご経験を共有いただける方や、[OpenInfra Digital Sovereignty Working Group](https://openinfrafoundation.formstack.com/forms/digital_sovereignty_wg_interest_form)の活動に関心のある方は、[ecosystem@openinfra.org](mailto:ecosystem@openinfra.org) までご連絡ください。
 
 </section>

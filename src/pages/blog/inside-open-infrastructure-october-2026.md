@@ -6,7 +6,7 @@ date: 2026-11-02T16:17:28.557Z
 category:
   - value: category-h2Ztx9rpD
     label: Community
-hidePost: true
+hidePost: false
 seo:
   url: https://openinfra.org/blog/openinfra-newsletter-october-2026
   twitterUsername: "@openinfradev"

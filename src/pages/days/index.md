@@ -109,21 +109,6 @@ pastMeetups:
   title: Past Openinfra Days
   meetups:
     - background: /img/oid-cover-image.png
-      date: September 6, 2025
-      location: Nairobi, Kenya
-      link: https://www.meetup.com/kenya-openinfra-user-group/
-      name: KENYA
-    - background: /img/oid-cover-image.png
-      date: May 22, 2025
-      location: Stockholm, Sweden
-      link: https://www.meetup.com/openinfra-user-group-sweden/events/306139678/
-      name: SWEDEN
-    - background: /img/openinfra-days/openinfra-days-cards/oid-pasadena.png
-      name: NORTH AMERICA
-      date: March 6 & 7, 2025
-      location: Pasadena, California
-      link: https://www.youtube.com/live/W9OmGdtJAAE?si=OO_WjYr7A6ktAv5A
-    - background: /img/oid-cover-image.png
       name: DRC
       date: February 4, 2026
       location: Kinshasa, DRC
@@ -131,19 +116,10 @@ pastMeetups:
 communityEvents:
   title: More Open Source Community Events
   events:
-    - name: KubeCon + CloudNativeCon + OpenInfra Summit + PyTorch Conference China
-        2026
-      link: https://www.lfasiallc.com/kubecon-cloudnativecon-openinfra-summit-china/
-      date: September 8-9, 2026
-      location: Shanghai, CN
-    - link: https://www.sovereign-cloud-days.eu/en
-      date: October 22–25, 2026
-      location: Saarbrücken, Germany
-      name: Sovereign Cloud Days Germany
-    - name: Alasca Summit
-      link: https://alasca.cloud/en/alasca-summit-2026/
-      date: November 3-4, 2026
-      location: Dresden, Germany
+    - name: KubeCon + CloudNativeCon Europe
+      link: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/
+      date: 15-18 March
+      location: Barcelona, Spain
 bottomBanner:
   background: /img/summit-landing/subscribe/subscribe-banner-bg.png
   title: |

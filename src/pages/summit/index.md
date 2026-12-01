@@ -55,6 +55,16 @@ sponsorBanner:
 pastSummits:
   title: Past OpenInfra Summits
   summits:
+    - key: asia-26
+      imageLink: https://youtube.com/playlist?list=PLYUhmBLBlro0&si=pCG0nw0ShkVvWBR8
+      notification:
+        button:
+          link: https://youtube.com/playlist?list=PLYUhmBLBlro0&si=pCG0nw0ShkVvWBR8
+          text: Learn More
+        text: " "
+      date: " September 8-9, 2026"
+      location: Shanghai International Convention Center Oriental Riverside Hotel
+      background: /img/summit-asia-26.png
     - key: europe-25
       background: /img/summit-landing/cards/summit-europe-25-2.png
       date: October 17-19, 2025

@@ -73,38 +73,10 @@ upcomingMeetups:
       text: SIGN UP TO BE NOTIFIED
       url: https://openinfrafoundation.formstack.com/forms/2026_openinfra_events_updates
   meetups:
-    - background: /img/oif-ptg-h2-2026.jpg
+    - background: /img/oif-ptg-h1-2027.jpg
       location: Project Teams Gathering
       link: https://openinfra.org/ptg/
-      date: October 12-16
-    - background: /img/scs2026.png
-      date: October 22–25, 2026
-      location: OpenInfra Track at Sovereign Cloud Days
-      link: https://www.sovereign-cloud-days.eu/en
-    - location: OpenInfra Track at ALASCA Summit
-      link: https://alasca.cloud/en/alasca-summit-2026/alasca-summit-2026-programme/alasca-summit-2026-call-for-contributions/
-      background: /img/oif-alasca.jpg
-      date: November 3-4, 2026
-    - location: " Cloud Operator Days Tokyo"
-      link: https://cloudopsdays.com/
-      date: August-September 2026
-      background: /img/oif-2-codt-1-.jpg
-    - background: /img/oif-2-india-1-.jpg
-      location: Booth at KubeCon India
-      date: June 18-19, 2026
-      link: https://events.linuxfoundation.org/kubecon-cloudnativecon-india/
-    - background: /img/oif-2-sweden.jpg
-      date: May 21, 2026
-      link: https://www.meetup.com/openinfra-user-group-sweden/events/313615139/
-      location: OpenInfra Forum Sweden
-    - date: April 20-24, 2026
-      location: Project Teams Gathering
-      link: https://openinfra.org/ptg/
-      background: /img/oif-ptg-h1-2026.jpg
-    - background: /img/openstackjp-closed.jpg
-      link: https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/
-      date: July 29-30, 2026
-      location: Booth at KubeCon Japan
+      date: 12-16 April 2027
 pastMeetups:
   title: Past Openinfra Days
   meetups:
@@ -118,7 +90,7 @@ communityEvents:
   events:
     - name: KubeCon + CloudNativeCon Europe
       link: https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/
-      date: 15-18 March
+      date: 15-18 March 2027
       location: Barcelona, Spain
 bottomBanner:
   background: /img/summit-landing/subscribe/subscribe-banner-bg.png

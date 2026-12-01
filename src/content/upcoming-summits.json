@@ -3,15 +3,15 @@
   "summits": [
     {
       "key": "china-26",
-      "background": "/img/summit-landing/cards/summit-asia-26.png",
-      "date": "September 8-9, 2026",
-      "location": "Shanghai International Convention Center Oriental Riverside Hotel",
-      "imageLink": "https://www.lfopensource.cn/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/",
+      "background": "/img/eu-27.png",
+      "date": "Coming 2027",
+      "location": "Europe",
+      "imageLink": "https://openinfrafoundation.formstack.com/forms/2027_openinfra_events_interest_form",
       "notification": {
         "text": " ",
         "button": {
-          "link": "https://www.lfasiallc.com/kubecon-cloudnativecon-openinfra-summit-china/",
-          "text": "Learn More"
+          "link": "https://openinfrafoundation.formstack.com/forms/2027_openinfra_events_interest_form",
+          "text": "Get Notified"
         }
       }
     }

@@ -82,7 +82,7 @@ registration:
   button:
     text: Register
     link: https://linuxfoundation.regfox.com/openinfra-day-north-america
-    display: true
+    display: false
 sponsors:
   display: true
   title: Thank you to Our Sponsors!

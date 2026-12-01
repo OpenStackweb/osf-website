@@ -17,49 +17,12 @@ upcomingDaysEvents:
     img: /img/2027-oi-days.png
     alt: openinfra-days
   events:
-    - title: <a href="/days/kenya">OpenInfra Day Kenya</a>
-      date: November 6 & 7, 2026
-      location: Nairobi, Kenya
-      registration: <a href="https://zenlipa.co.ke/events/GErIfp">Register</a>  | <a
-        href="https://drive.google.com/file/d/1bM_9ulQpLWYHJznqDhQpSky0aDONUMO9/view?usp=sharing">Sponsor</a>
-        |  <a
-        href="https://cfp.openinfra-ke.org/openinfra-days-kenya-2026/schedule/">Schedule</a>
-      sponsor: ""
-    - title: <a href="/days/northamerica">OpenInfra Day North America</a>
-      date: November 17, 2026
-      location: Marriott Marquis, Chicago, IL
-      registration: >+
-        <a href="https://linuxfoundation.regfox.com/openinfra-day-north-america"
-        target="_blank">Register</a> | <a
-        href="https://openinfra-day-northamerica-2026.sessionize.com/">Schedule</a>
-        | <a
-        href="https://drive.google.com/file/d/1KyeLJVZbbBEyaP9QnMzSl1Qil56aMIwT/view?usp=sharing"_blank">Sponsor</a>
-
-      sponsor: ""
-    - title: <a href="https://2026.vietopeninfra.org/en/" target="_blank">Kubernetes
-        Community Day x OpenInfra Day Vietnam</a>
-      date: July 25, 2026
-      location: Hanoi, Vietnam
-      registration: |
-        EVENT COMPLETED
-      sponsor: ""
-    - title: >
-        <a
-        href="https://www.meetup.com/openstack-nigeria-user-group/events/315706846/"_blank">OpenInfra
-        Days Nigeria</a>
-      date: August 29, 2026
-      location: Jalingo, Nigeria
-      registration: |
-        EVENT COMPLETED
-      sponsor: ""
-    - title: <a
-        href="https://community2.cncf.io/events/details/cncf-kcd-south-korea-presents-kcd-x-ceph-x-openinfra-day-korea-2026/"
-        target="_blank">KCD x Ceph x OpenInfra Day Korea</a>
-      date: September 1, 2026
-      location: Seoul, South Korea
-      registration: |+
-        EVENT COMPLETED
-
+    - title: Coming Soon!
+      date: Coming in 2027
+      location: Global
+      registration: <a
+        href="https://openinfrafoundation.formstack.com/forms/2027_openinfra_events_interest_form">Signup
+        to get notified about 2027 OpenInfra Days! </a>
 upcomingMeetups:
   title: OpenInfra Community Events
   banner:
@@ -78,13 +41,18 @@ upcomingMeetups:
       link: https://openinfra.org/ptg/
       date: 12-16 April 2027
 pastMeetups:
-  title: Past Openinfra Days
+  title: Past OpenInfra Days
   meetups:
     - background: /img/oid-cover-image.png
-      name: DRC
-      date: February 4, 2026
-      location: Kinshasa, DRC
-      link: https://www.meetup.com/dddrcassociation/
+      name: VIETNAM
+      link: https://youtube.com/playlist?list=PLXNEMKsDbwEY&si=3bY3gZ7g4eSn98iP
+      date: "25 July 2026  "
+      location: Hanoi, Vietnam
+    - background: /img/oid-cover-image.png
+      name: KOREA
+      link: https://youtube.com/playlist?list=PLRL1s6Tfy1b8&si=4fmc5fCVau7uNgXi
+      date: 1 September 2026
+      location: Seoul, South Korea
 communityEvents:
   title: More Open Source Community Events
   events:

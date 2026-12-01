@@ -17,12 +17,12 @@ upcomingDaysEvents:
     img: /img/2027-oi-days.png
     alt: openinfra-days
   events:
-    - title: Coming Soon!
+    - title: <a
+        href="https://openinfrafoundation.formstack.com/forms/2027_openinfra_events_interest_form">2027
+        OpenInfra Days!</a>
       date: Coming in 2027
       location: Global
-      registration: <a
-        href="https://openinfrafoundation.formstack.com/forms/2027_openinfra_events_interest_form">Sign
-        up to get notified about 2027 OpenInfra Days!</a>
+      registration: More info coming soon!
 upcomingMeetups:
   title: OpenInfra Community Events
   banner:

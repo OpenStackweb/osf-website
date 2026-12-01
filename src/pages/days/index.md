@@ -19,8 +19,8 @@ upcomingDaysEvents:
   events:
     - title: <a
         href="https://openinfrafoundation.formstack.com/forms/2027_openinfra_events_interest_form">2027
-        OpenInfra Days!</a>
-      date: Coming in 2027
+        OpenInfra Days</a>
+      date: "2027"
       location: Global
       registration: More info coming soon!
       sponsor: <a

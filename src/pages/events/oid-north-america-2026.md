@@ -14,15 +14,15 @@ header:
   bannerAlt: OpenInfra Day North America 2026
   title: OpenInfra Day North America 2026
   dateLocation: November 17, 2026 | Marriott Marquis — Chicago, IL
-  note: "Marriott Marquis Chicago - Level 2, Great Lakes Ballrooms E & F "
+  note: THANK YOU FOR JOINING US!
   buttons:
     - text: Register
       link: https://linuxfoundation.regfox.com/openinfra-day-north-america
-      display: true
+      display: false
     - text: Schedule
       link: https://openinfra-day-northamerica-2026.sessionize.com/
-      display: true
-    - display: true
+      display: false
+    - display: false
       text: Venue Map
       link: https://drive.google.com/file/d/1EptpMJ79h7NBc-1nZnP2mJKe87QHviNc/view?usp=sharing
 about:

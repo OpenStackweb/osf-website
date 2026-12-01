@@ -14,14 +14,14 @@ header:
   bannerAlt: OpenInfra Days Kenya 2026
   title: OpenInfra Days Kenya 2026
   dateLocation: November 6-7, 2026 | Node NBO — Gigiri, Nairobi, Kenya
-  note: Building Africa's Digital Sovereignty with Open Infrastructure
+  note: THANK YOU FOR JOINING US!
   buttons:
     - text: Register
       link: https://openinfra-user-group-ke-l8cvq4.zenlipa.co.ke/events/GErIfp
-      display: true
+      display: false
     - text: Schedule
       link: https://cfp.openinfra-ke.org/openinfra-days-kenya-2026/schedule/
-      display: true
+      display: false
 about:
   display: true
   title: About the Event
@@ -65,7 +65,7 @@ venue:
   description: Node NBO is a campus in Gigiri, Nairobi, at the frontier of energy,
     AI and infrastructure, built for the builders shaping Africa's future.
 registration:
-  display: true
+  display: false
   title: Registration & Passes
   passes:
     - label: Speakers

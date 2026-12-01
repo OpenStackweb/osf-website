@@ -11,14 +11,14 @@ subTitle: " "
 eventsSchedule:
   title: OpenInfra Events Schedule 2026
   events:
-    - name: OpenInfra Day Kenya
-      date: November 6–7, 2026
-      location: Nairobi, Kenya
-      link: /days/kenya
-    - name: OpenInfra Day North America
-      date: November 17, 2026
-      location: Chicago, IL
-      link: /days/northamerica
+    - name: Get Notified about 2027 Events
+      date: Coming 2027
+      location: Global
+      link: https://openinfrafoundation.formstack.com/forms/2027_openinfra_events_interest_form
+    - name: April PTG
+      date: April 12-16, 2027
+      location: Virtual
+      link: https://openinfra.org/ptg/
 footer:
   button: ""
   buttonText: ""

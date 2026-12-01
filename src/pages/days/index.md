@@ -21,8 +21,8 @@ upcomingDaysEvents:
       date: Coming in 2027
       location: Global
       registration: <a
-        href="https://openinfrafoundation.formstack.com/forms/2027_openinfra_events_interest_form">Signup
-        to get notified about 2027 OpenInfra Days! </a>
+        href="https://openinfrafoundation.formstack.com/forms/2027_openinfra_events_interest_form">Sign
+        up to get notified about 2027 OpenInfra Days!</a>
 upcomingMeetups:
   title: OpenInfra Community Events
   banner:

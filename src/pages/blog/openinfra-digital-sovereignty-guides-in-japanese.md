@@ -2,16 +2,18 @@
 templateKey: blog-post
 title: OpenInfra’s Digital Sovereignty Guides Are Now Available in Japanese
 author: Jimmy McArthur
-date: 2026-11-30T15:00:00.000Z
+date: 2026-12-08T14:00:00.000Z
 category:
   - value: category-h2Ztx9rpD
     label: Community
   - value: category-KMY0e6q9N
     label: OpenStack
-hidePost: true
+hidePost: false
 seo:
   title: OpenInfra’s Digital Sovereignty Guides Are Now Available in Japanese
-  description: Read the announcement in English or Japanese, meet the contributors who translated the digital sovereignty guides, and explore how to use them when designing a cloud or evaluating providers.
+  description: Read the announcement in English or Japanese, meet the contributors
+    who translated the digital sovereignty guides, and explore how to use them
+    when designing a cloud or evaluating providers.
   url: https://openinfra.org/blog/openinfra-digital-sovereignty-guides-in-japanese
   twitterUsername: "@OpenInfraDev"
 ---

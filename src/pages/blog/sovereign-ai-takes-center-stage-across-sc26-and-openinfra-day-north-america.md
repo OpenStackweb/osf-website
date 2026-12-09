@@ -6,7 +6,7 @@ date: 2026-12-02T18:04:00.167Z
 category:
   - value: category-h2Ztx9rpD
     label: Community
-hidePost: true
+hidePost: false
 seo:
   description: "In Chicago, HPC and cloud-native communities converged on a shared
     truth: Digital Sovereignty for AI requires open, vendor-neutral stacks—and

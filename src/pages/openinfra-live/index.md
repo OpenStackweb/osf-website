@@ -14,6 +14,18 @@ hero:
     our <strong>Select Live Broadcasts</strong> on YouTube & LinkedIn, or
     catchup by streaming the <strong>Podcast</strong> on Spotify & Apple Music."
 episodes:
+  - episodeDescription: In this episode of OpenInfra Live, hosts Kendall Nelson and
+      Wes Wilson speak with Kevin Carter, a Product Director at Rackspace and
+      longtime OpenStack community contributor, to reflect on the surprises of
+      2026 and share predictions for open-source infrastructure in 2027.
+    applePodcastsLink: https://podcasts.apple.com/us/podcast/2027-predictions/id6788132895?i=1000806791208
+    hidden: false
+    date: 2026-12-10T15:00:00.000Z
+    episodeSpeakers: Kevin Carter
+    spotifyLink: https://open.spotify.com/episode/58cuk65E8mz0FG8C8bDsFo?si=x76cYYlSRTGHa9dOyFk9kQ
+    youtubeEmbed: https://www.youtube.com/embed/fm4qSqjRy0k?si=n3ssA4In8ye66ie9
+    episodeTitle: 2027 Predictions
+    youtubeLink: https://youtu.be/fm4qSqjRy0k
   - episodeDescription: >-
       By the end of October, the OpenStack community had shipped fifty security
       advisories, making 2026 the busiest year in security bug triage and

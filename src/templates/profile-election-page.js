@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from "react"
+import useElectionProfile from '../utils/use-election-profile';
+import React, { useEffect } from "react"
 import { connect } from 'react-redux'
 import { navigate } from "gatsby"
 import Layout from '../components/Layout'
@@ -10,7 +11,7 @@ import CandidateProfile from "../components/CandidateProfile"
 import 'openstack-uicore-foundation/lib/css/components/index.css';
 import { getElectionMemberProfile } from '../actions/member-actions';
 import { getElectionStatus } from "../actions/election-actions";
-import { updateUserInfo } from "openstack-uicore-foundation/lib/security/actions";
+
 import ProfileSubNav from "../components/ProfileSubNav";
 import { MEMBERSHIP_TYPE_NONE } from "../actions/user-actions";
 
@@ -54,42 +55,26 @@ const ProfileElectionPage = ({
     initialMembershipType,
     getElectionMemberProfile,
     getElectionStatus,
-    electionStatus,
-    updateUserInfo,
 }) => {
 
     useEffect(() => {
         if (initialMembershipType === MEMBERSHIP_TYPE_NONE) {
-            return navigate('/a/profile?membership_type=foundation')
+            navigate('/a/profile?membership_type=foundation');
         }
-        getElectionStatus();
-        if (currentMember?.id) {
-            getElectionMemberProfile
-                (
-                    currentMember?.id,
-                    'groups,all_affiliations,candidate_profile,election_applications,election_nominations,election_nominations.candidate',
-                    'election_nominations.candidate.first_name,election_nominations.candidate.last_name',
-                    'election_applications.nominator.none,election_nominations.candidate.none'
-                ).then((profile) => {
+    }, [initialMembershipType]);
 
-                    const updatedProfile = {
-                        ...currentMember,
-                        election_applications: [...profile.election_applications],
-                        election_nominations: [...profile.election_nominations],
-                    };
-                    updateUserInfo(updatedProfile);
-                });
-        }
-    }, [])
+    const result = useElectionProfile(currentMember?.id, getElectionStatus, getElectionMemberProfile);
+    if (!result) return <Layout><p role="status">Loading election…</p></Layout>;
+    if (result.error) return <Layout><p role="alert">Could not load election details. Please reload the page.</p></Layout>;
 
     return (
         <Layout>
             <SEO />
             <ProfileElectionPageTemplate
-                currentMember={currentMember}
+                currentMember={result.profile}
                 location={location}
                 isLoggedUser={isLoggedUser}
-                electionStatus={electionStatus}
+                electionStatus={result.election}
             />
         </Layout>
     )
@@ -99,10 +84,8 @@ export default connect(state => ({
     isLoggedUser: state.loggedUserState.isLoggedUser,
     initialMembershipType: state.userState.currentMembershipType,
     currentMember: state.loggedUserState.member,
-    electionStatus: state.electionState.election_status,
 }),
     {
         getElectionMemberProfile,
         getElectionStatus,
-        updateUserInfo
     })(ProfileElectionPage)

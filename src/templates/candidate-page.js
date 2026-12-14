@@ -1,4 +1,6 @@
-import React, { useEffect } from "react"
+import { electionAccess } from '../utils/election-access.mjs';
+import useElectionProfile from '../utils/use-election-profile';
+import React from "react"
 import { connect } from 'react-redux'
 import Layout from '../components/Layout'
 import TopBar from "../components/TopBar";
@@ -20,6 +22,7 @@ export const CandidatePageTemplate = ({
     electionStatus
 }) => {
 
+    const { canEdit } = electionAccess(electionStatus, currentMember?.candidate_profile);
     const onCandidateApplicationSubmit = (application) => {
         updateCandidateProfile(application);
     }
@@ -29,8 +32,8 @@ export const CandidatePageTemplate = ({
             <div className="wrapper project-background candidate-form-hero">
                 <TopBar />
                 <NavbarV2 isLoggedUser={isLoggedUser} />
-                <Header title="Accept Nomination" subTitle="To accept nominations and be listed as a candidate for the OpenInfra election, please answer the questions below." />
-                <p className="candidate-form-disclaimer">All fields below are required.</p>
+                <Header title="Candidate Application" subTitle={electionStatus?.name} />
+                {canEdit && <p className="candidate-form-disclaimer">All fields below are required.</p>}
             </div>
             <AjaxLoader show={loading} size={120} />
             <main className="main">
@@ -39,14 +42,14 @@ export const CandidatePageTemplate = ({
                         <div className="container about-s1-container">
                             <div className="columns">
                                 <div className="column">
-                                    {electionStatus?.status === "NominationsOpen" &&
+                                    {canEdit ?
                                         <>
                                             <hr />
                                             <CandidateForm
                                                 electionStatus={electionStatus}
                                                 currentMember={currentMember}
                                                 saveCandidateProfile={onCandidateApplicationSubmit} />
-                                        </>
+                                        </> : <p>Candidate applications are closed for your account.</p>
                                     }
                                 </div>
                             </div>
@@ -65,17 +68,11 @@ const CandidatePage = ({
     currentMember,
     getElectionMemberProfile,
     getElectionStatus,
-    electionStatus,
 }) => {
 
-    useEffect(() => {
-        if (!electionStatus) {
-            getElectionStatus();
-        }
-        if(currentMember?.id) {
-            getElectionMemberProfile(currentMember?.id);
-        }
-    }, [])
+    const result = useElectionProfile(currentMember?.id, getElectionStatus, getElectionMemberProfile);
+    if (!result) return <Layout><p role="status">Loading election…</p></Layout>;
+    if (result.error) return <Layout><p role="alert">Could not load election details. Please reload the page.</p></Layout>;
 
     return (
         <Layout>
@@ -83,8 +80,8 @@ const CandidatePage = ({
             <CandidatePageTemplate
                 isLoggedUser={isLoggedUser}
                 loading={loading}
-                electionStatus={electionStatus}
-                currentMember={currentMember}
+                electionStatus={result.election}
+                currentMember={result.profile}
                 updateCandidateProfile={updateCandidateProfile}
             />
         </Layout>
@@ -95,7 +92,6 @@ export default connect(state => ({
     isLoggedUser: state.loggedUserState.isLoggedUser,
     currentMember: state.loggedUserState.member,
     loading: state.electionState.loading,
-    electionStatus: state.electionState.election_status,
 }),
     {
         updateCandidateProfile,

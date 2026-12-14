@@ -31,7 +31,10 @@ export const getElectionStatus = () => (dispatch, getState) => {
     `${window.API_BASE_URL}/api/public/v1/elections/current`,
     null
   )({})(dispatch)
-    .then(() => dispatch(stopLoading()))
+    .then(({ response }) => {
+      dispatch(stopLoading());
+      return response;
+    })
     .catch((e) => {
       dispatch(stopLoading());
       console.log(e);

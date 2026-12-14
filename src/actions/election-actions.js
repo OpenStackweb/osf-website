@@ -153,13 +153,13 @@ export const updateCandidateProfile = (profile) => async (dispatch, getState) =>
       dispatch(stopLoading());
       Swal.fire({
         title: "Success",
-        text: "The changes in the profile has been saved",
+        text: "Your candidate application has been saved.",
         type: "success",
       }).then((result) => {
         if (result.value) {
           const updatedProfile = { ...member, candidate_profile: { ...member.candidate_profile, ...updatedCandidateProfile } };
           dispatch(updateUserInfo(updatedProfile));
-          navigate('/a/profile')
+          navigate('/a/profile/elections')
         }
       });
     })

@@ -28,3 +28,17 @@ test('closed and missing elections never enable actions', () => {
     assert.ok(!access.active && !access.canEdit && !access.nominationsOpen);
   }
 });
+
+test('members can start or edit applications after nominations close until the deadline', () => {
+  const election = {
+    id: 1, status: 'ElectionUpComing', nomination_opens: 100, nomination_application_deadline: 300,
+  };
+  for (const profile of [undefined, individual]) {
+    const access = electionAccess(election, profile, 299);
+    assert.ok(access.canEdit && !access.gold && !access.nominationsOpen);
+    assert.equal(electionAccess(election, profile, 99).canEdit, false);
+    assert.equal(electionAccess(election, profile, 300).canEdit, false);
+    assert.equal(electionAccess({ ...election, status: 'ElectionOpen' }, profile, 299).canEdit, false);
+  }
+  assert.equal(electionAccess(election, gold, 301).canEdit, true);
+});

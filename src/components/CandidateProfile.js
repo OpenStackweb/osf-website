@@ -52,6 +52,12 @@ const CandidateProfile = ({ electionProfile, electionStatus }) => {
                         {nominationsOpen && ' A completed application and ' + electionStatus.nominations_limit + ' nominations are required to appear on the ballot.'}
                     </p>
                 )}
+                {canEdit && !gold && !nominationsOpen && (
+                    <p>
+                        Applications are open until {moment.unix(electionStatus.nomination_application_deadline).utc().format('D MMMM YYYY, HH:mm [UTC]')}.
+                        {' '}If you are applying as a Gold candidate, notify your Foundation contact after saving your application.
+                    </p>
+                )}
                 {canEdit && (
                     <button onClick={handleAcceptNomination}>
                         {candidate?.has_accepted_nomination ? 'Edit Candidate Application' : count ? 'Accept Nomination' : 'Fill Out Application'}

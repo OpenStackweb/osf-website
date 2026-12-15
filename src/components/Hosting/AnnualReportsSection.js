@@ -4,6 +4,7 @@ import LinkComponent from "../LinkComponent";
 const AnnualReportsSection = () => {
   // Annual reports data - newest first (2025 to 2014)
   const annualReports = [
+    { year: 2026, url: 'https://openinfra.org/annual-report/2026' },
     { year: 2025, url: 'https://openinfra.org/annual-report/2025' },
     { year: 2024, url: 'https://openinfra.dev/annual-report/2024' },
     { year: 2023, url: 'https://openinfra.dev/annual-report/2023' },

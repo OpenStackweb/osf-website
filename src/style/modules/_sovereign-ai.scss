@@ -1,0 +1,283 @@
+// Extend the Digital Sovereignty layout without changing the other landing pages.
+.digital-sovereignty-page.sovereign-ai-page {
+  font-family: "Roboto", sans-serif;
+  color: #161616;
+
+  main a:focus-visible {
+    outline: 3px solid #2671c4;
+    outline-offset: 4px;
+  }
+
+  .hero-project-content {
+    padding: 64px 24px 54px;
+    .hero-project-title {
+      margin-top: 0;
+      max-width: 1000px;
+      text-wrap: balance;
+    }
+    .ds-guide-links { margin: 30px 0 0; }
+    .button {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 13px 28px;
+      white-space: normal;
+    }
+  }
+
+  .ds-section-title {
+    margin-top: 0;
+    text-wrap: balance;
+  }
+
+  .ai-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .ai-card, .ds-resource-card {
+    h3 {
+      color: inherit;
+      font: 700 23px/1.22 "Roboto", sans-serif;
+      margin: 0;
+    }
+    p { margin: 0; }
+    &:hover, &:focus { text-decoration: none; }
+  }
+
+  .ai-card {
+    flex-direction: column;
+    gap: 16px;
+    font-size: 17px;
+    line-height: 1.55;
+    color: #fff;
+    svg, .ai-read { color: #fec84b; }
+    p { color: #e0e0e0; }
+    .ai-read {
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 16px;
+      font-weight: 700;
+      span { margin-left: 4px; }
+    }
+    &:hover, &:focus {
+      color: #fff;
+      background: #0b0b0b;
+      .ai-read { text-decoration: underline; }
+    }
+  }
+
+  .ds-resource-card {
+    h3 {
+      font-size: 19px;
+      span { color: #b81319; }
+    }
+    &:focus { color: #161616; }
+    &:hover h3, &:focus h3 { text-decoration: underline; }
+  }
+
+  .ds-section-join .ds-join-button { font-size: 15px; }
+
+  .ai-authors {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.65;
+    text-wrap: balance;
+  }
+  .ds-member-logo-wrapper img {
+    width: 120px;
+    max-width: 95%;
+    height: 64px;
+    object-fit: contain;
+  }
+
+  .ai-back, .ai-reader a {
+    color: #b81319;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    &:hover { color: #781215; }
+  }
+  .ai-back {
+    margin-bottom: 18px;
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .ai-reader {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 800px);
+    justify-content: center;
+    gap: 60px;
+    border-top: 1px solid #ddd;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 46px 24px 70px;
+  }
+  .ai-contents {
+    align-self: start;
+    position: sticky;
+    top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+    padding: 8px;
+    font-size: 16px;
+    line-height: 1.45;
+    strong {
+      font: 700 20px/1.2 "Jura", "Roboto", sans-serif;
+      text-transform: uppercase;
+      margin-top: 12px;
+      &:first-child { margin-top: 0; }
+    }
+    a {
+      color: #333;
+      text-decoration: none;
+      &:hover { text-decoration: underline; }
+    }
+    > a:last-child {
+      border-top: 1px solid #ddd;
+      padding-top: 20px;
+      margin-top: 12px;
+      color: #b81319;
+    }
+  }
+  .ai-figures {
+    display: flex;
+    gap: 10px;
+    a {
+      background: #f3f3f3;
+      border-radius: 5px;
+      padding: 8px;
+    }
+  }
+  .ai-chapter { min-width: 0; }
+
+  // These elements are rendered from Markdown, outside PurgeCSS's JS scan.
+  /*! purgecss start ignore */
+  .ai-article {
+    font-size: 18px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+    [id] { scroll-margin-top: 24px; }
+    h2, h3 {
+      color: #161616;
+      text-wrap: balance;
+    }
+    h2 {
+      margin: 52px 0 20px;
+      font: 700 34px/1.15 "Jura", "Roboto", sans-serif;
+      &:first-child { margin-top: 0; }
+    }
+    h3 {
+      margin: 34px 0 14px;
+      padding: 0;
+      font: 700 23px/1.3 "Roboto", sans-serif;
+    }
+    p, ul { margin: 0 0 1em; }
+    ul { list-style: disc; padding-left: 1.25em; }
+    li + li { margin-top: 0.6em; }
+    li::marker { color: #c41a1f; }
+    figure {
+      margin: 32px 0;
+      a {
+        display: block;
+        border: 1px solid #d5d5d5;
+        border-radius: 12px;
+        overflow: hidden;
+        cursor: zoom-in;
+        &:hover { border-color: currentColor; }
+      }
+      a > img { display: block; width: 100%; height: auto; }
+      .ai-zoom {
+        display: block;
+        padding: 8px 14px;
+        font-size: 15px;
+        background: #f5f5f5;
+        text-align: right;
+      }
+    }
+    figcaption {
+      margin-top: 12px;
+      color: #444;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+    .ai-table {
+      overflow-x: auto;
+      &:focus-visible { outline: 2px solid #2671c4; }
+      margin: 24px 0;
+    }
+    table {
+      min-width: 690px;
+      font-size: 16px;
+      line-height: 1.4;
+      overflow-wrap: normal;
+    }
+    caption { color: #161616; font-weight: 700; text-align: left; }
+    td, th { padding: 12px; vertical-align: top; }
+    thead { background-color: #222; color: #fff; }
+    tbody tr:nth-child(even) { background: #f3f3f3; }
+  }
+  /*! purgecss end ignore */
+
+  .ai-pagination {
+    margin-top: 50px;
+    border-top: 1px solid #ddd;
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    font-size: 17px;
+    line-height: 1.4;
+    a {
+      text-decoration: none;
+      &:hover { text-decoration: underline; }
+      &:last-child { margin-left: auto; text-align: right; }
+    }
+    span { display: block; font-size: 15px; color: #444; }
+  }
+
+  @media (max-width: 991px) {
+    .ai-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ai-reader {
+      display: block;
+      max-width: 800px;
+      padding: 24px;
+    }
+    .ai-contents {
+      position: static;
+      max-height: none;
+      overflow: visible;
+      padding: 0;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 36px;
+      strong { flex-basis: 100%; }
+      > a:last-child { display: none; }
+      a { text-decoration: underline; }
+    }
+  }
+  @media (max-width: 767px) {
+    .hero-project-content {
+      padding: 40px 22px;
+      .hero-project-title, .hero-project-entry { max-width: 100%; }
+      .hero-project-title { font-size: 32px; line-height: 1.15; }
+      .hero-project-entry { font-size: 18px; line-height: 1.5; }
+    }
+    .ds-section-title { font-size: 30px; line-height: 1.15; }
+    .ai-grid { grid-template-columns: 1fr; gap: 18px; }
+    .ai-card { gap: 12px; }
+    .ai-article {
+      font-size: 17px;
+      h2 { font-size: 28px; }
+    }
+    .ai-pagination { flex-direction: column; }
+  }
+}

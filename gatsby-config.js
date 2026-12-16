@@ -302,11 +302,12 @@ module.exports = {
         whitelistPatterns: [/^carousel/, /^projects-s/, /^company-level-/, /^more-recent-single-/, /^fa/, /^logo-/, /^modal/],
         // Markdown content is not scanned for selectors (PurgeCSS only reads
         // js/jsx/ts/tsx), so tags that appear solely in markdown -- such as the
-        // numbered lists in legal pages -- must be kept explicitly.
+        // numbered lists in legal pages and figures and tables in the
+        // Sovereign AI guides -- must be kept explicitly.
         purgeCSSOptions: {
           safelist: {
             standard: ["ds-guide-links"],
-            greedy: [/(^|\s)ol($|[\s:.[])/],
+            greedy: [/(^|\s)ol($|[\s:.[])/, /\bai-article\b/],
           },
         },
         purgeOnly: ["/style"], // applies purging only on the bulma css file
